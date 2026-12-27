@@ -28,7 +28,7 @@ Platform: 🟢 Online  |  Pipeline: v3.0.0  |  Cron: 6-hourly refresh
 ### 🎯 Featured Systems
 <!--PINNED_REPOS_START-->
 * **🟩 Z-Quest:** A real-world gamified quest platform for interactive urban exploration.
-    * 🍏 [App Store](https://apps.apple.com/il/app/z-quest/id6759739875) | 🤖 [Google Play](https://play.google.com/store/apps/details?id=com.zviel.zquest)
+    * 🌐 [yalasa.co.il](https://yalasa.co.il/)
 
 <!--PINNED_REPOS_END-->
 
